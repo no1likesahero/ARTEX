@@ -2,5 +2,5 @@
   "name": "artex-mcp-rea",
   "private": true,
   "version": "1.0.0",
-  "dependencies": { "rea-agents": "6.8.0" }
+  "dependencies": { "rea-agents": "7.2.0" }
 }
